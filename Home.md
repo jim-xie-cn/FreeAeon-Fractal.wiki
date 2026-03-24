@@ -58,8 +58,8 @@ See the following for complete usage, parameter details, and advanced examples:
 ### Guide (HTML) - 🌐 [Browser View]
 > 💡 Recommended for direct reading in browser.
 
-🔗 [English Edition](https://jim-xie-cn.github.io/FreeAeon-Fractal/docs/html/en/index.html)
-🔗 [Chinese Edition](https://jim-xie-cn.github.io/FreeAeon-Fractal/docs/html/zh/index.html)
+🔗 <a href="https://jim-xie-cn.github.io/FreeAeon-Fractal/docs/html/en/index.html" target="_blank" rel="noreferrer">English Edition</a>
+🔗 <a href="https://jim-xie-cn.github.io/FreeAeon-Fractal/docs/html/zh/index.html" target="_blank" rel="noreferrer">Chinese Edition</a>
 
 ### Guide (Markdown) - 🐙 [GitHub View]
 > 💡 Best for viewing directly on GitHub.
