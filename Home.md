@@ -55,17 +55,17 @@ pip install FreeAeon-Fractal
 ## 📚 User Guide
 See the following for complete usage, parameter details, and advanced examples:
 
-### Guide (HTML) - 🌐 [Browser View]
-> 💡 Recommended for direct reading in browser.
-
-🔗 <a href="https://jim-xie-cn.github.io/FreeAeon-Fractal/docs/html/en/index.html" target="_blank" rel="noreferrer">English Edition</a>
-🔗 <a href="https://jim-xie-cn.github.io/FreeAeon-Fractal/docs/html/zh/index.html" target="_blank" rel="noreferrer">Chinese Edition</a>
-
 ### Guide (Markdown) - 🐙 [GitHub View]
 > 💡 Best for viewing directly on GitHub.
 
-🔗 [English Edition](https://github.com/jim-xie-cn/FreeAeon-Fractal/blob/main/docs/markdown/en/index.md)
-🔗 [Chinese Edition](https://github.com/jim-xie-cn/FreeAeon-Fractal/blob/main/docs/markdown/zh/index.md)
+🔗 [English Edition](docs/markdown/en/index.md)
+🔗 [Chinese Edition](docs/markdown/zh/index.md)
+
+### Guide (HTML) - 🌐 [Browser View]
+> 💡 Recommended for direct reading in browser.
+
+🔗 [English Edition](https://jim-xie-cn.github.io/FreeAeon-Fractal/docs/html/en/index.html)
+🔗 [Chinese Edition](https://jim-xie-cn.github.io/FreeAeon-Fractal/docs/html/zh/index.html)
 
 ## 📄 License
 
