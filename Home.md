@@ -1,5 +1,3 @@
-**FreeAeon-Fractal** is a Python toolkit for computing **Multifractal Spectra**, **Fractal Dimensions**, **Fractal Lacunarity** and **Fourier Spectra** of images or series.
-
 # FreeAeon-Fractal Documentation
 
 ## Project Overview
