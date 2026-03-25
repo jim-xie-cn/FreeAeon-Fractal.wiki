@@ -13,16 +13,6 @@
 - ⚡ **GPU Acceleration**: Optional GPU support for faster computation
 - 📊 **Visualization**: Built-in rich visualization capabilities
 
-### Installation
-
-```bash
-pip install FreeAeon-Fractal
-```
-
-**Requirements**:
-- Python 3.6+
-- OpenCV (`cv2`) support
-
 ## Application Domains
 
 ### Medical Imaging
@@ -52,6 +42,15 @@ pip install FreeAeon-Fractal
 
 ## 📚 User Guide
 See the following for complete usage, parameter details, and advanced examples:
+
+### Installation
+
+```bash
+pip install FreeAeon-Fractal
+```
+**Requirements**:
+- Python 3.6+
+- OpenCV (`cv2`) support
 
 ### Guide (Markdown) - 🐙 [GitHub View]
 > 💡 Best for viewing directly on GitHub.
